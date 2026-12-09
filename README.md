@@ -2,8 +2,6 @@
 
 A full-stack web application that serves as a "Letterboxd for Music," allowing users to track, rate, and review albums while discovering new music through an algorithmic, recursive recommendation engine. It also features a custom playlist generator that curates and syncs personalized tracks directly to the user's Spotify account.
 
- **[Live Demo URL]**  |   **[Backend Repo URL (if separate)]**
-
 ---
 
 ##  Key Features
